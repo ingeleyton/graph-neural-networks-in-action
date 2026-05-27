@@ -41,14 +41,14 @@ Clone this repository into your agent skills directory:
 
 ```bash
 mkdir -p ~/.config/agents/skills
-git clone <your-github-repo-url> ~/.config/agents/skills/graph-neural-networks-in-action
+git clone https://github.com/ingeleyton/graph-neural-networks-in-action.git ~/.config/agents/skills/graph-neural-networks-in-action
 ```
 
 For Claude Code-style skills, clone it into:
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone <your-github-repo-url> ~/.claude/skills/graph-neural-networks-in-action
+git clone https://github.com/ingeleyton/graph-neural-networks-in-action.git ~/.claude/skills/graph-neural-networks-in-action
 ```
 
 ## Usage
