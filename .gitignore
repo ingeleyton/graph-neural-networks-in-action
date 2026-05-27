@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Editor and local agent state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Book/source extraction artifacts
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+book_skill_work/
+full_text.txt
+metadata.json
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
